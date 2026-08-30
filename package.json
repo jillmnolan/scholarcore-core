@@ -35,6 +35,8 @@
     "dongli.python-preview",
     "cstrap.python-snippets",
     "xirider.livecode",
-    "ms-python.black-formatter"
+    "ms-python.black-formatter",
+    "gruntfuggly.todo-tree",
+    "kevinkyang.auto-comment-blocks"
   ]
 }
