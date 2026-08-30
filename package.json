@@ -1,0 +1,40 @@
+{
+  "name": "scholarcore-core",
+  "displayName": "ScholarCore Core",
+  "description": "ScholarCore Core Extension Pack",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.134.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [ 
+    "ms-python.python",
+    "wholroyd.jinja",
+    "batisteo.vscode-django",
+    "VisualStudioExptTeam.vscodeintellicode",
+    "ms-python.vscode-python-envs",
+    "njpwerner.autodocstring",
+    "KevinRose.vsc-python-indent",
+    "ms-toolsai.jupyter",
+    "ms-python.vscode-pylance",
+    "donjayamanne.git-extension-pack",
+    "treetsidesoftware.code-spell-checker",
+    "kaih2o.python-resource-monitor",
+    "EricSia.pythonsnippets3",
+    "hebarkman.vscode-djaneiro",
+    "deerawan.vscode-dash",
+    "oderwat.indent-rainbow",
+    "traBpUkciP.wolf",
+    "almenon.arepl",
+    "mintlify.document",
+    "sourcery.sourcery",
+    "njqdev.vscode-python-typehint",
+    "LittleFoxTeam.vscode-python-test-adapter",
+    "dongli.python-preview",
+    "cstrap.python-snippets",
+    "xirider.livecode",
+    "ms-python.black-formatter"
+  ]
+}
